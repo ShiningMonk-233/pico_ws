@@ -1,0 +1,26 @@
+-- Install configuration: ""
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/launch
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/launch/swift_pico_simulation.launch.py
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/config
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/config/swift_pico_bridge.yaml
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/resource
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/resource/swift.yaml
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/resource/roll_pitch_yawrate_thrust_controller_swift_big.yaml
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/resource/roll_pitch_yawrate_thrust_controller_swift.yaml
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/worlds
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/worlds/swift_pico_world.sdf
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/ament_index/resource_index/package_run_dependencies/rotors_swift_gazebo
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/ament_index/resource_index/parent_prefix_path/rotors_swift_gazebo
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/environment/ament_prefix_path.sh
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/environment/ament_prefix_path.dsv
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/environment/path.sh
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/environment/path.dsv
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/local_setup.bash
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/local_setup.sh
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/local_setup.zsh
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/local_setup.dsv
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/package.dsv
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/ament_index/resource_index/packages/rotors_swift_gazebo
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/cmake/rotors_swift_gazeboConfig.cmake
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/cmake/rotors_swift_gazeboConfig-version.cmake
+-- Installing: /home/honey/pico_ws/install/rotors_swift_gazebo/share/rotors_swift_gazebo/package.xml

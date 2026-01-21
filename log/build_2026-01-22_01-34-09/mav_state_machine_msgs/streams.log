@@ -1,0 +1,33 @@
+[0.016s] Invoking command in '/home/honey/pico_ws/build/mav_state_machine_msgs': /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_state_machine_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_state_machine_msgs
+[0.065s] -- The C compiler identification is GNU 11.4.0
+[0.123s] -- The CXX compiler identification is GNU 11.4.0
+[0.130s] -- Detecting C compiler ABI info
+[0.198s] -- Detecting C compiler ABI info - done
+[0.203s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.204s] -- Detecting C compile features
+[0.204s] -- Detecting C compile features - done
+[0.206s] -- Detecting CXX compiler ABI info
+[0.289s] -- Detecting CXX compiler ABI info - done
+[0.295s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.295s] -- Detecting CXX compile features
+[0.295s] -- Detecting CXX compile features - done
+[0.305s] [31mCMake Error at CMakeLists.txt:8 (find_package):
+[0.305s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[0.305s]   has asked CMake to find a package configuration file provided by
+[0.305s]   "ament_cmake", but CMake did not find one.
+[0.305s] 
+[0.305s]   Could not find a package configuration file provided by "ament_cmake" with
+[0.305s]   any of the following names:
+[0.305s] 
+[0.305s]     ament_cmakeConfig.cmake
+[0.305s]     ament_cmake-config.cmake
+[0.305s] 
+[0.305s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[0.306s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[0.306s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[0.306s]   has been installed.
+[0.306s] 
+[0.306s] [0m
+[0.306s] -- Configuring incomplete, errors occurred!
+[0.306s] See also "/home/honey/pico_ws/build/mav_state_machine_msgs/CMakeFiles/CMakeOutput.log".
+[0.316s] Invoked command in '/home/honey/pico_ws/build/mav_state_machine_msgs' returned '1': /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_state_machine_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_state_machine_msgs

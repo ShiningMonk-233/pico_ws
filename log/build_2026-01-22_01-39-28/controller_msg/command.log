@@ -1,0 +1,1 @@
+Invoking command in '/home/honey/pico_ws/build/controller_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/controller_tuner/controller_msg -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/controller_msg

@@ -1,0 +1,1 @@
+Invoking command in '/home/honey/pico_ws/build/swift_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/swift_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_msgs

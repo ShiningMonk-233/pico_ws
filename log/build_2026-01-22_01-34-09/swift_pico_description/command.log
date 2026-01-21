@@ -1,0 +1,2 @@
+Invoking command in '/home/honey/pico_ws/build/swift_pico_description': /usr/bin/cmake /home/honey/pico_ws/src/swift_pico_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_pico_description
+Invoked command in '/home/honey/pico_ws/build/swift_pico_description' returned '1': /usr/bin/cmake /home/honey/pico_ws/src/swift_pico_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_pico_description

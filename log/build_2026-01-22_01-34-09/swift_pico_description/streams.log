@@ -1,0 +1,33 @@
+[0.018s] Invoking command in '/home/honey/pico_ws/build/swift_pico_description': /usr/bin/cmake /home/honey/pico_ws/src/swift_pico_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_pico_description
+[0.070s] -- The C compiler identification is GNU 11.4.0
+[0.129s] -- The CXX compiler identification is GNU 11.4.0
+[0.136s] -- Detecting C compiler ABI info
+[0.203s] -- Detecting C compiler ABI info - done
+[0.208s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.208s] -- Detecting C compile features
+[0.209s] -- Detecting C compile features - done
+[0.211s] -- Detecting CXX compiler ABI info
+[0.290s] -- Detecting CXX compiler ABI info - done
+[0.296s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.296s] -- Detecting CXX compile features
+[0.296s] -- Detecting CXX compile features - done
+[0.311s] [31mCMake Error at CMakeLists.txt:5 (find_package):
+[0.312s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[0.312s]   has asked CMake to find a package configuration file provided by
+[0.313s]   "ament_cmake", but CMake did not find one.
+[0.313s] 
+[0.313s]   Could not find a package configuration file provided by "ament_cmake" with
+[0.313s]   any of the following names:
+[0.313s] 
+[0.313s]     ament_cmakeConfig.cmake
+[0.313s]     ament_cmake-config.cmake
+[0.313s] 
+[0.313s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[0.313s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[0.313s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[0.313s]   has been installed.
+[0.313s] 
+[0.313s] [0m
+[0.314s] -- Configuring incomplete, errors occurred!
+[0.314s] See also "/home/honey/pico_ws/build/swift_pico_description/CMakeFiles/CMakeOutput.log".
+[0.322s] Invoked command in '/home/honey/pico_ws/build/swift_pico_description' returned '1': /usr/bin/cmake /home/honey/pico_ws/src/swift_pico_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_pico_description

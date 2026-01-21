@@ -1,0 +1,1 @@
+Invoking command in '/home/honey/pico_ws/build/mav_state_machine_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_state_machine_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_state_machine_msgs

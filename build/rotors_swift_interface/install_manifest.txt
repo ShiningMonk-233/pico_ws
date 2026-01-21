@@ -1,0 +1,16 @@
+/home/honey/pico_ws/install/rotors_swift_interface/lib/rotors_swift_interface/rotors_swift_interface
+/home/honey/pico_ws/install/rotors_swift_interface/share/ament_index/resource_index/package_run_dependencies/rotors_swift_interface
+/home/honey/pico_ws/install/rotors_swift_interface/share/ament_index/resource_index/parent_prefix_path/rotors_swift_interface
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/environment/ament_prefix_path.sh
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/environment/ament_prefix_path.dsv
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/environment/path.sh
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/environment/path.dsv
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/local_setup.bash
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/local_setup.sh
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/local_setup.zsh
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/local_setup.dsv
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/package.dsv
+/home/honey/pico_ws/install/rotors_swift_interface/share/ament_index/resource_index/packages/rotors_swift_interface
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/cmake/rotors_swift_interfaceConfig.cmake
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/cmake/rotors_swift_interfaceConfig-version.cmake
+/home/honey/pico_ws/install/rotors_swift_interface/share/rotors_swift_interface/package.xml

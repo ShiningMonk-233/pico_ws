@@ -1,0 +1,2 @@
+Invoking command in '/home/honey/pico_ws/build/rotors_swift_description': /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/rotors_swift_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/rotors_swift_description
+Invoked command in '/home/honey/pico_ws/build/rotors_swift_description' returned '1': /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/rotors_swift_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/rotors_swift_description

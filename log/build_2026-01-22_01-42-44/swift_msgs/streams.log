@@ -1,0 +1,191 @@
+[0.025s] Invoking command in '/home/honey/pico_ws/build/swift_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/swift_msgs -- -j16 -l16
+[0.066s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.088s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.089s] [  6%] Built target ament_cmake_python_copy_swift_msgs
+[0.427s] running egg_info
+[0.428s] creating swift_msgs.egg-info
+[0.428s] writing swift_msgs.egg-info/PKG-INFO
+[0.428s] writing dependency_links to swift_msgs.egg-info/dependency_links.txt
+[0.429s] writing top-level names to swift_msgs.egg-info/top_level.txt
+[0.429s] writing manifest file 'swift_msgs.egg-info/SOURCES.txt'
+[0.440s] reading manifest file 'swift_msgs.egg-info/SOURCES.txt'
+[0.440s] writing manifest file 'swift_msgs.egg-info/SOURCES.txt'
+[0.500s] [  6%] Built target swift_msgs__cpp
+[0.516s] [  9%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_generator_c.dir/rosidl_generator_c/swift_msgs/msg/detail/swift_msgs__functions.c.o[0m
+[0.518s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.519s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[0.521s] [ 19%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.528s] [ 19%] Built target ament_cmake_python_build_swift_msgs_egg
+[0.632s] [ 22%] [32m[1mLinking C shared library libswift_msgs__rosidl_generator_c.so[0m
+[0.739s] [ 22%] Built target swift_msgs__rosidl_generator_c
+[0.755s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[0.762s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[0.766s] [ 32%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.036s] [ 35%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/swift_msgs/msg/swift_msgs__type_support.cpp.o[0m
+[1.151s] [ 38%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/swift_msgs/msg/detail/dds_fastrtps/swift_msgs__type_support.cpp.o[0m
+[1.312s] [ 41%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/swift_msgs/msg/detail/swift_msgs__type_support.cpp.o[0m
+[1.372s] [ 45%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/swift_msgs/msg/swift_msgs__type_support.cpp.o[0m
+[1.387s] [ 48%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/swift_msgs/msg/detail/swift_msgs__type_support_c.cpp.o[0m
+[1.473s] [ 51%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_c.so[0m
+[1.587s] [ 51%] Built target swift_msgs__rosidl_typesupport_c
+[1.614s] [ 54%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/swift_msgs/msg/detail/swift_msgs__type_support.c.o[0m
+[1.745s] [ 58%] [32m[1mLinking C shared library libswift_msgs__rosidl_typesupport_introspection_c.so[0m
+[1.820s] [ 58%] Built target swift_msgs__rosidl_typesupport_introspection_c
+[1.903s] [ 61%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_cpp.so[0m
+[2.045s] [ 64%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.073s] [ 64%] Built target swift_msgs__rosidl_typesupport_cpp
+[2.232s] [ 67%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[2.305s] [ 67%] Built target swift_msgs__rosidl_typesupport_fastrtps_cpp
+[2.602s] [ 67%] Built target swift_msgs__rosidl_typesupport_fastrtps_c
+[2.785s] [ 70%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[2.910s] [ 70%] Built target swift_msgs__rosidl_typesupport_introspection_cpp
+[2.959s] [ 70%] Built target swift_msgs
+[2.999s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.522s] [ 74%] Built target swift_msgs__py
+[3.550s] [ 77%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_generator_py.dir/rosidl_generator_py/swift_msgs/msg/_swift_msgs_s.c.o[0m
+[3.687s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/libswift_msgs__rosidl_generator_py.so[0m
+[3.755s] [ 80%] Built target swift_msgs__rosidl_generator_py
+[3.789s] [ 83%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.801s] [ 87%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.801s] [ 90%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[3.917s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/swift_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.930s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/swift_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.986s] [100%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/swift_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.994s] [100%] Built target swift_msgs__rosidl_typesupport_c__pyext
+[3.994s] [100%] Built target swift_msgs__rosidl_typesupport_introspection_c__pyext
+[4.026s] [100%] Built target swift_msgs__rosidl_typesupport_fastrtps_c__pyext
+[4.042s] Invoked command in '/home/honey/pico_ws/build/swift_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/swift_msgs -- -j16 -l16
+[4.044s] Invoking command in '/home/honey/pico_ws/build/swift_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/swift_msgs
+[4.055s] -- Install configuration: ""
+[4.055s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/ament_index/resource_index/rosidl_interfaces/swift_msgs
+[4.055s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs
+[4.055s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg
+[4.055s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail
+[4.056s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__struct.h
+[4.056s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__functions.c
+[4.056s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__functions.h
+[4.056s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__type_support.h
+[4.056s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/swift_msgs.h
+[4.056s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_generator_c__visibility_control.h
+[4.057s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/library_path.sh
+[4.057s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/library_path.dsv
+[4.057s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_c.so
+[4.058s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_c.so" to ""
+[4.059s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs
+[4.059s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg
+[4.059s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail
+[4.059s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_fastrtps_c.h
+[4.059s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.059s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_c.so
+[4.059s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[4.059s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs
+[4.059s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg
+[4.059s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail
+[4.060s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_introspection_c.h
+[4.060s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__type_support.c
+[4.060s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.060s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_c.so
+[4.060s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_c.so" to ""
+[4.060s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_c.so
+[4.060s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_c.so" to ""
+[4.061s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs
+[4.061s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg
+[4.061s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail
+[4.061s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__builder.hpp
+[4.061s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__traits.hpp
+[4.061s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__struct.hpp
+[4.062s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__type_support.hpp
+[4.062s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/swift_msgs.hpp
+[4.062s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.062s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs
+[4.063s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg
+[4.063s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail
+[4.063s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_fastrtps_cpp.hpp
+[4.063s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/dds_fastrtps
+[4.063s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.063s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_cpp.so
+[4.063s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.064s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs
+[4.064s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg
+[4.064s] -- Up-to-date: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail
+[4.064s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_introspection_cpp.hpp
+[4.064s] -- Installing: /home/honey/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__type_support.cpp
+[4.064s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_cpp.so
+[4.065s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[4.066s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_cpp.so
+[4.066s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_cpp.so" to ""
+[4.066s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/pythonpath.sh
+[4.067s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/pythonpath.dsv
+[4.067s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info
+[4.067s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[4.068s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.068s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[4.068s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.069s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs
+[4.069s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.069s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.069s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/__init__.py
+[4.069s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.070s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_c.c
+[4.070s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.070s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.070s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg
+[4.070s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/__init__.py
+[4.071s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/_swift_msgs_s.c
+[4.071s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/_swift_msgs.py
+[4.071s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/libswift_msgs__rosidl_generator_py.so
+[4.106s] Listing '/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs'...
+[4.106s] Compiling '/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/__init__.py'...
+[4.106s] Listing '/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg'...
+[4.106s] Compiling '/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/__init__.py'...
+[4.106s] Compiling '/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/_swift_msgs.py'...
+[4.112s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.112s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.112s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.113s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.113s] -- Installing: /home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.113s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.113s] -- Installing: /home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_py.so
+[4.114s] -- Set runtime path of "/home/honey/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_py.so" to ""
+[4.114s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/msg/SwiftMsgs.idl
+[4.114s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/msg/SwiftMsgs.msg
+[4.116s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/ament_index/resource_index/package_run_dependencies/swift_msgs
+[4.116s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/ament_index/resource_index/parent_prefix_path/swift_msgs
+[4.116s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/ament_prefix_path.sh
+[4.117s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/ament_prefix_path.dsv
+[4.117s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/path.sh
+[4.120s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/environment/path.dsv
+[4.120s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.bash
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.sh
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.zsh
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.dsv
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/package.dsv
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/ament_index/resource_index/packages/swift_msgs
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_cExport.cmake
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.121s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cExport.cmake
+[4.122s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.122s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_cppExport.cmake
+[4.122s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cppExport.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_pyExport.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/rosidl_cmake-extras.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.124s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.125s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.125s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.125s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.125s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgsConfig.cmake
+[4.128s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgsConfig-version.cmake
+[4.128s] -- Installing: /home/honey/pico_ws/install/swift_msgs/share/swift_msgs/package.xml
+[4.149s] Invoked command in '/home/honey/pico_ws/build/swift_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/swift_msgs

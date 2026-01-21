@@ -1,0 +1,581 @@
+[0.074s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.074s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72bce1065270>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72bce1064850>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72bce1064850>>, mixin_verb=('build',))
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.188s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/honey/pico_ws'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'ros'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extensions ['cmake', 'python']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'cmake'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'python'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extensions ['python_setup_py']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner) by extension 'python_setup_py'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/controller_msg) by extension 'ros'
+[0.199s] DEBUG:colcon.colcon_core.package_identification:Package 'src/controller_tuner/controller_msg' with type 'ros.ament_cmake' and name 'controller_msg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extensions ['colcon_pkg']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extension 'colcon_pkg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extensions ['colcon_meta']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extension 'colcon_meta'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extensions ['ros']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/error_msg) by extension 'ros'
+[0.200s] DEBUG:colcon.colcon_core.package_identification:Package 'src/controller_tuner/error_msg' with type 'ros.ament_cmake' and name 'error_msg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller_tuner/pid_tune) by extension 'ros'
+[0.200s] DEBUG:colcon.colcon_core.package_identification:Package 'src/controller_tuner/pid_tune' with type 'ros.ament_cmake' and name 'pid_tune'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_comm) by extension 'ros'
+[0.201s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mav_comm/mav_comm' with type 'ros.ament_cmake' and name 'mav_comm'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_msgs) by extension 'ros'
+[0.202s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mav_comm/mav_msgs' with type 'ros.ament_cmake' and name 'mav_msgs'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_planning_msgs) by extension 'ros'
+[0.203s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mav_comm/mav_planning_msgs' with type 'ros.ament_cmake' and name 'mav_planning_msgs'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_state_machine_msgs) by extension 'ros'
+[0.204s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mav_comm/mav_state_machine_msgs' with type 'ros.ament_cmake' and name 'mav_state_machine_msgs'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/mav_comm/mav_system_msgs) by extension 'ros'
+[0.205s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mav_comm/mav_system_msgs' with type 'ros.ament_cmake' and name 'mav_system_msgs'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_control) by extension 'ros'
+[0.206s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rotors_simulator/rotors_control' with type 'ros.ament_cmake' and name 'rotors_control'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_description) by extension 'ros'
+[0.207s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rotors_simulator/rotors_swift_description' with type 'ros.ament_cmake' and name 'rotors_swift_description'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_gazebo) by extension 'ros'
+[0.208s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rotors_simulator/rotors_swift_gazebo' with type 'ros.ament_cmake' and name 'rotors_swift_gazebo'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/rotors_swift_interface) by extension 'ros'
+[0.208s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rotors_simulator/rotors_swift_interface' with type 'ros.ament_cmake' and name 'rotors_swift_interface'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rotors_simulator/swift_msgs) by extension 'ros'
+[0.209s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rotors_simulator/swift_msgs' with type 'ros.ament_cmake' and name 'swift_msgs'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'src/swift_pico' with type 'ros.ament_cmake' and name 'swift_pico'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/swift_pico_description) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'src/swift_pico_description' with type 'ros.ament_cmake' and name 'swift_pico_description'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/whycon) by extension 'ros'
+[0.212s] DEBUG:colcon.colcon_core.package_identification:Package 'src/whycon' with type 'ros.ament_cmake' and name 'whycon'
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.235s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.235s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.236s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/honey/pico_ws/install
+[0.237s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 288 installed packages in /opt/ros/humble
+[0.238s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'cmake_target' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'cmake_clean_first' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'cmake_force_configure' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'ament_cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'controller_msg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.263s] DEBUG:colcon.colcon_core.verb:Building package 'controller_msg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/controller_msg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/controller_msg', 'merge_install': False, 'path': '/home/honey/pico_ws/src/controller_tuner/controller_msg', 'symlink_install': False, 'test_result_base': None}
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'cmake_target' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'cmake_clean_first' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'cmake_force_configure' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'ament_cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'error_msg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.263s] DEBUG:colcon.colcon_core.verb:Building package 'error_msg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/error_msg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/error_msg', 'merge_install': False, 'path': '/home/honey/pico_ws/src/controller_tuner/error_msg', 'symlink_install': False, 'test_result_base': None}
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'cmake_target' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.264s] DEBUG:colcon.colcon_core.verb:Building package 'mav_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/mav_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/mav_msgs', 'merge_install': False, 'path': '/home/honey/pico_ws/src/mav_comm/mav_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'cmake_target' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_state_machine_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.264s] DEBUG:colcon.colcon_core.verb:Building package 'mav_state_machine_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/mav_state_machine_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/mav_state_machine_msgs', 'merge_install': False, 'path': '/home/honey/pico_ws/src/mav_comm/mav_state_machine_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'cmake_target' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'mav_system_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.264s] DEBUG:colcon.colcon_core.verb:Building package 'mav_system_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/mav_system_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/mav_system_msgs', 'merge_install': False, 'path': '/home/honey/pico_ws/src/mav_comm/mav_system_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'cmake_target' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.265s] DEBUG:colcon.colcon_core.verb:Building package 'rotors_swift_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/rotors_swift_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/rotors_swift_description', 'merge_install': False, 'path': '/home/honey/pico_ws/src/rotors_simulator/rotors_swift_description', 'symlink_install': False, 'test_result_base': None}
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'cmake_target' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.265s] DEBUG:colcon.colcon_core.verb:Building package 'swift_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/swift_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/swift_msgs', 'merge_install': False, 'path': '/home/honey/pico_ws/src/rotors_simulator/swift_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'cmake_target' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'swift_pico_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.265s] DEBUG:colcon.colcon_core.verb:Building package 'swift_pico_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/swift_pico_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/swift_pico_description', 'merge_install': False, 'path': '/home/honey/pico_ws/src/swift_pico_description', 'symlink_install': False, 'test_result_base': None}
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'catkin_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'whycon' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.266s] DEBUG:colcon.colcon_core.verb:Building package 'whycon' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/whycon', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/whycon', 'merge_install': False, 'path': '/home/honey/pico_ws/src/whycon', 'symlink_install': False, 'test_result_base': None}
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'mav_planning_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.266s] DEBUG:colcon.colcon_core.verb:Building package 'mav_planning_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/mav_planning_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/mav_planning_msgs', 'merge_install': False, 'path': '/home/honey/pico_ws/src/mav_comm/mav_planning_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'catkin_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'pid_tune' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.267s] DEBUG:colcon.colcon_core.verb:Building package 'pid_tune' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/pid_tune', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/pid_tune', 'merge_install': False, 'path': '/home/honey/pico_ws/src/controller_tuner/pid_tune', 'symlink_install': False, 'test_result_base': None}
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'cmake_target' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.267s] DEBUG:colcon.colcon_core.verb:Building package 'rotors_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/rotors_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/rotors_control', 'merge_install': False, 'path': '/home/honey/pico_ws/src/rotors_simulator/rotors_control', 'symlink_install': False, 'test_result_base': None}
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.267s] DEBUG:colcon.colcon_core.verb:Building package 'rotors_swift_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/rotors_swift_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/rotors_swift_gazebo', 'merge_install': False, 'path': '/home/honey/pico_ws/src/rotors_simulator/rotors_swift_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'cmake_target' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'rotors_swift_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.268s] DEBUG:colcon.colcon_core.verb:Building package 'rotors_swift_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/rotors_swift_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/rotors_swift_interface', 'merge_install': False, 'path': '/home/honey/pico_ws/src/rotors_simulator/rotors_swift_interface', 'symlink_install': False, 'test_result_base': None}
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'cmake_target' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'cmake_clean_cache' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'cmake_clean_first' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'cmake_force_configure' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'ament_cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'catkin_cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'mav_comm' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.268s] DEBUG:colcon.colcon_core.verb:Building package 'mav_comm' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/mav_comm', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/mav_comm', 'merge_install': False, 'path': '/home/honey/pico_ws/src/mav_comm/mav_comm', 'symlink_install': False, 'test_result_base': None}
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'cmake_target' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'cmake_clean_cache' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'cmake_clean_first' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'cmake_force_configure' from command line to 'False'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'ament_cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'catkin_cmake_args' from command line to 'None'
+[0.268s] Level 5:colcon.colcon_core.verb:set package 'swift_pico' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.268s] DEBUG:colcon.colcon_core.verb:Building package 'swift_pico' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/honey/pico_ws/build/swift_pico', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/honey/pico_ws/install/swift_pico', 'merge_install': False, 'path': '/home/honey/pico_ws/src/swift_pico', 'symlink_install': False, 'test_result_base': None}
+[0.268s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.269s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.269s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/mav_comm/mav_msgs' with build type 'ament_cmake'
+[0.269s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/mav_comm/mav_msgs'
+[0.272s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.272s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.272s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.275s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/controller_tuner/controller_msg' with build type 'ament_cmake'
+[0.275s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/controller_tuner/controller_msg'
+[0.275s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.275s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.277s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/rotors_simulator/rotors_swift_description' with build type 'ament_cmake'
+[0.277s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/rotors_simulator/rotors_swift_description'
+[0.278s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.278s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.280s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/rotors_simulator/swift_msgs' with build type 'ament_cmake'
+[0.280s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/rotors_simulator/swift_msgs'
+[0.280s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.280s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.282s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/controller_tuner/error_msg' with build type 'ament_cmake'
+[0.283s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/controller_tuner/error_msg'
+[0.283s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.283s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.285s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/mav_comm/mav_state_machine_msgs' with build type 'ament_cmake'
+[0.285s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/mav_comm/mav_state_machine_msgs'
+[0.285s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.286s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.288s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/mav_comm/mav_system_msgs' with build type 'ament_cmake'
+[0.288s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/mav_comm/mav_system_msgs'
+[0.288s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.288s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.290s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/swift_pico_description' with build type 'ament_cmake'
+[0.290s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/swift_pico_description'
+[0.290s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.290s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.292s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/whycon' with build type 'ament_cmake'
+[0.292s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/whycon'
+[0.293s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.293s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.298s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/mav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_msgs
+[0.300s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/controller_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/controller_tuner/controller_msg -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/controller_msg
+[0.301s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/rotors_swift_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/rotors_swift_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/rotors_swift_description
+[0.303s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/swift_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/swift_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_msgs
+[0.305s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/error_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/controller_tuner/error_msg -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/error_msg
+[0.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/mav_state_machine_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_state_machine_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_state_machine_msgs
+[0.309s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/mav_system_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_system_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_system_msgs
+[0.312s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/swift_pico_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/swift_pico_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_pico_description
+[0.318s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/whycon': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/whycon -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/whycon
+[0.627s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/honey/pico_ws/build/rotors_swift_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/rotors_swift_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/rotors_swift_description
+[0.628s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/rotors_swift_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/rotors_swift_description -- -j16 -l16
+[0.635s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/honey/pico_ws/build/swift_pico_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/swift_pico_description -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/swift_pico_description
+[0.637s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/swift_pico_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/swift_pico_description -- -j16 -l16
+[0.663s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/honey/pico_ws/build/rotors_swift_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/rotors_swift_description -- -j16 -l16
+[0.674s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/rotors_swift_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/rotors_swift_description
+[0.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/honey/pico_ws/build/swift_pico_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/swift_pico_description -- -j16 -l16
+[0.679s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/swift_pico_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/swift_pico_description
+[0.764s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rotors_swift_description)
+[0.765s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/honey/pico_ws/build/rotors_swift_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/rotors_swift_description
+[0.766s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description' for CMake module files
+[0.767s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description' for CMake config files
+[0.767s] Level 1:colcon.colcon_core.shell:create_environment_hook('rotors_swift_description', 'cmake_prefix_path')
+[0.767s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/hook/cmake_prefix_path.ps1'
+[0.768s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/hook/cmake_prefix_path.dsv'
+[0.768s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/hook/cmake_prefix_path.sh'
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/bin'
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/lib/pkgconfig/rotors_swift_description.pc'
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/lib/python3.10/site-packages'
+[0.770s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/bin'
+[0.770s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.ps1'
+[0.771s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.dsv'
+[0.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.sh'
+[0.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.bash'
+[0.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.zsh'
+[0.774s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/honey/pico_ws/install/rotors_swift_description/share/colcon-core/packages/rotors_swift_description)
+[0.775s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rotors_swift_description)
+[0.776s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description' for CMake module files
+[0.776s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description' for CMake config files
+[0.777s] Level 1:colcon.colcon_core.shell:create_environment_hook('rotors_swift_description', 'cmake_prefix_path')
+[0.777s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/hook/cmake_prefix_path.ps1'
+[0.777s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/hook/cmake_prefix_path.dsv'
+[0.779s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/hook/cmake_prefix_path.sh'
+[0.779s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/bin'
+[0.779s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/lib/pkgconfig/rotors_swift_description.pc'
+[0.780s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/lib/python3.10/site-packages'
+[0.780s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/rotors_swift_description/bin'
+[0.780s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.ps1'
+[0.781s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.dsv'
+[0.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.sh'
+[0.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.bash'
+[0.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/rotors_swift_description/share/rotors_swift_description/package.zsh'
+[0.783s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/honey/pico_ws/install/rotors_swift_description/share/colcon-core/packages/rotors_swift_description)
+[0.783s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/honey/pico_ws/src/rotors_simulator/rotors_swift_gazebo' with build type 'ament_cmake'
+[0.783s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/honey/pico_ws/src/rotors_simulator/rotors_swift_gazebo'
+[0.784s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.784s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.792s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/honey/pico_ws/build/rotors_swift_gazebo': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/rotors_swift_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/rotors_swift_description:/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/rotors_swift_gazebo -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/rotors_swift_gazebo
+[0.826s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(swift_pico_description)
+[0.826s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description' for CMake module files
+[0.827s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/honey/pico_ws/build/swift_pico_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/swift_pico_description
+[0.827s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description' for CMake config files
+[0.828s] Level 1:colcon.colcon_core.shell:create_environment_hook('swift_pico_description', 'cmake_prefix_path')
+[0.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/hook/cmake_prefix_path.ps1'
+[0.829s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/hook/cmake_prefix_path.dsv'
+[0.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/hook/cmake_prefix_path.sh'
+[0.830s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/bin'
+[0.830s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/lib/pkgconfig/swift_pico_description.pc'
+[0.830s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/lib/python3.10/site-packages'
+[0.831s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/bin'
+[0.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.ps1'
+[0.832s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.dsv'
+[0.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.sh'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.bash'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.zsh'
+[0.834s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/honey/pico_ws/install/swift_pico_description/share/colcon-core/packages/swift_pico_description)
+[0.835s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(swift_pico_description)
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description' for CMake module files
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description' for CMake config files
+[0.836s] Level 1:colcon.colcon_core.shell:create_environment_hook('swift_pico_description', 'cmake_prefix_path')
+[0.836s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/hook/cmake_prefix_path.ps1'
+[0.837s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/hook/cmake_prefix_path.dsv'
+[0.837s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/hook/cmake_prefix_path.sh'
+[0.837s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/bin'
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/lib/pkgconfig/swift_pico_description.pc'
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/lib/python3.10/site-packages'
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/swift_pico_description/bin'
+[0.839s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.ps1'
+[0.839s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.dsv'
+[0.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.sh'
+[0.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.bash'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/swift_pico_description/share/swift_pico_description/package.zsh'
+[0.842s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/honey/pico_ws/install/swift_pico_description/share/colcon-core/packages/swift_pico_description)
+[1.191s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/honey/pico_ws/build/whycon' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/honey/pico_ws/src/whycon -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/whycon
+[1.204s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(whycon)
+[1.204s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/whycon' for CMake module files
+[1.204s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/whycon' for CMake config files
+[1.205s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/whycon/bin'
+[1.205s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/whycon/lib/pkgconfig/whycon.pc'
+[1.205s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/whycon/lib/python3.10/site-packages'
+[1.205s] Level 1:colcon.colcon_core.environment:checking '/home/honey/pico_ws/install/whycon/bin'
+[1.205s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/whycon/share/whycon/package.ps1'
+[1.206s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/honey/pico_ws/install/whycon/share/whycon/package.dsv'
+[1.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/whycon/share/whycon/package.sh'
+[1.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/whycon/share/whycon/package.bash'
+[1.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/honey/pico_ws/install/whycon/share/whycon/package.zsh'
+[1.207s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/honey/pico_ws/install/whycon/share/colcon-core/packages/whycon)
+[2.054s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.054s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.054s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[2.055s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.061s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.061s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.061s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.070s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.070s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/honey/pico_ws/install/local_setup.ps1'
+[2.071s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/honey/pico_ws/install/_local_setup_util_ps1.py'
+[2.072s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/honey/pico_ws/install/setup.ps1'
+[2.073s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/honey/pico_ws/install/local_setup.sh'
+[2.073s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/honey/pico_ws/install/_local_setup_util_sh.py'
+[2.073s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/honey/pico_ws/install/setup.sh'
+[2.074s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/honey/pico_ws/install/local_setup.bash'
+[2.074s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/honey/pico_ws/install/setup.bash'
+[2.075s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/honey/pico_ws/install/local_setup.zsh'
+[2.075s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/honey/pico_ws/install/setup.zsh'

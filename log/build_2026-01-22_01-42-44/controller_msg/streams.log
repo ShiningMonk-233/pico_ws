@@ -1,0 +1,191 @@
+[0.026s] Invoking command in '/home/honey/pico_ws/build/controller_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/controller_msg -- -j16 -l16
+[0.062s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.075s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.093s] [  6%] Built target ament_cmake_python_copy_controller_msg
+[0.506s] [  6%] Built target controller_msg__cpp
+[0.514s] [  9%] [32mBuilding C object CMakeFiles/controller_msg__rosidl_generator_c.dir/rosidl_generator_c/controller_msg/msg/detail/pid_tune__functions.c.o[0m
+[0.521s] running egg_info
+[0.521s] creating controller_msg.egg-info
+[0.521s] writing controller_msg.egg-info/PKG-INFO
+[0.522s] writing dependency_links to controller_msg.egg-info/dependency_links.txt
+[0.522s] writing top-level names to controller_msg.egg-info/top_level.txt
+[0.522s] writing manifest file 'controller_msg.egg-info/SOURCES.txt'
+[0.523s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.526s] reading manifest file 'controller_msg.egg-info/SOURCES.txt'
+[0.527s] writing manifest file 'controller_msg.egg-info/SOURCES.txt'
+[0.530s] [ 16%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.536s] [ 19%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[0.613s] [ 19%] Built target ament_cmake_python_build_controller_msg_egg
+[0.684s] [ 22%] [32m[1mLinking C shared library libcontroller_msg__rosidl_generator_c.so[0m
+[0.781s] [ 22%] Built target controller_msg__rosidl_generator_c
+[0.813s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[0.814s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[0.823s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.011s] [ 35%] [32mBuilding CXX object CMakeFiles/controller_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/controller_msg/msg/pid_tune__type_support.cpp.o[0m
+[1.119s] [ 38%] [32mBuilding CXX object CMakeFiles/controller_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/controller_msg/msg/detail/pid_tune__type_support.cpp.o[0m
+[1.148s] [ 41%] [32mBuilding CXX object CMakeFiles/controller_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/controller_msg/msg/detail/dds_fastrtps/pid_tune__type_support.cpp.o[0m
+[1.489s] [ 45%] [32mBuilding CXX object CMakeFiles/controller_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/controller_msg/msg/detail/pid_tune__type_support_c.cpp.o[0m
+[1.521s] [ 48%] [32mBuilding CXX object CMakeFiles/controller_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/controller_msg/msg/pid_tune__type_support.cpp.o[0m
+[1.567s] [ 51%] [32mBuilding C object CMakeFiles/controller_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/controller_msg/msg/detail/pid_tune__type_support.c.o[0m
+[1.620s] [ 54%] [32m[1mLinking CXX shared library libcontroller_msg__rosidl_typesupport_c.so[0m
+[1.677s] [ 58%] [32m[1mLinking C shared library libcontroller_msg__rosidl_typesupport_introspection_c.so[0m
+[1.773s] [ 58%] Built target controller_msg__rosidl_typesupport_introspection_c
+[1.773s] [ 58%] Built target controller_msg__rosidl_typesupport_c
+[2.071s] [ 61%] [32m[1mLinking CXX shared library libcontroller_msg__rosidl_typesupport_introspection_cpp.so[0m
+[2.086s] [ 64%] [32m[1mLinking CXX shared library libcontroller_msg__rosidl_typesupport_cpp.so[0m
+[2.180s] [ 67%] [32m[1mLinking CXX shared library libcontroller_msg__rosidl_typesupport_fastrtps_c.so[0m
+[2.222s] [ 67%] Built target controller_msg__rosidl_typesupport_cpp
+[2.276s] [ 67%] Built target controller_msg__rosidl_typesupport_introspection_cpp
+[2.453s] [ 67%] Built target controller_msg__rosidl_typesupport_fastrtps_c
+[2.624s] [ 70%] [32m[1mLinking CXX shared library libcontroller_msg__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.831s] [ 70%] Built target controller_msg__rosidl_typesupport_fastrtps_cpp
+[2.897s] [ 70%] Built target controller_msg
+[2.981s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.450s] [ 74%] Built target controller_msg__py
+[3.486s] [ 77%] [32mBuilding C object CMakeFiles/controller_msg__rosidl_generator_py.dir/rosidl_generator_py/controller_msg/msg/_pid_tune_s.c.o[0m
+[3.647s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/controller_msg/libcontroller_msg__rosidl_generator_py.so[0m
+[3.709s] [ 80%] Built target controller_msg__rosidl_generator_py
+[3.741s] [ 90%] [32mBuilding C object CMakeFiles/controller_msg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/controller_msg/_controller_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.741s] [ 90%] [32mBuilding C object CMakeFiles/controller_msg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/controller_msg/_controller_msg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.742s] [ 90%] [32mBuilding C object CMakeFiles/controller_msg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/controller_msg/_controller_msg_s.ep.rosidl_typesupport_c.c.o[0m
+[3.897s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/controller_msg/controller_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.913s] [100%] [32m[1mLinking C shared library rosidl_generator_py/controller_msg/controller_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.920s] [100%] [32m[1mLinking C shared library rosidl_generator_py/controller_msg/controller_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.981s] [100%] Built target controller_msg__rosidl_typesupport_introspection_c__pyext
+[3.985s] [100%] Built target controller_msg__rosidl_typesupport_c__pyext
+[3.991s] [100%] Built target controller_msg__rosidl_typesupport_fastrtps_c__pyext
+[4.009s] Invoked command in '/home/honey/pico_ws/build/controller_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/controller_msg -- -j16 -l16
+[4.012s] Invoking command in '/home/honey/pico_ws/build/controller_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/controller_msg
+[4.023s] -- Install configuration: ""
+[4.023s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/ament_index/resource_index/rosidl_interfaces/controller_msg
+[4.023s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg
+[4.023s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg
+[4.023s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/pid_tune.h
+[4.024s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail
+[4.025s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__type_support.h
+[4.025s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__functions.c
+[4.025s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__functions.h
+[4.025s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__struct.h
+[4.025s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/rosidl_generator_c__visibility_control.h
+[4.025s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/library_path.sh
+[4.025s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/library_path.dsv
+[4.026s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_generator_c.so
+[4.027s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_generator_c.so" to ""
+[4.027s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg
+[4.027s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg
+[4.027s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail
+[4.027s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__rosidl_typesupport_fastrtps_c.h
+[4.027s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.027s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_fastrtps_c.so
+[4.027s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_fastrtps_c.so" to ""
+[4.027s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg
+[4.028s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg
+[4.028s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/pid_tune.hpp
+[4.028s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail
+[4.028s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__traits.hpp
+[4.028s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__builder.hpp
+[4.028s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__type_support.hpp
+[4.028s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__struct.hpp
+[4.028s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.029s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg
+[4.029s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg
+[4.029s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail
+[4.029s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/dds_fastrtps
+[4.029s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__rosidl_typesupport_fastrtps_cpp.hpp
+[4.029s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.029s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_fastrtps_cpp.so
+[4.030s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.030s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg
+[4.030s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg
+[4.030s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail
+[4.030s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__type_support.c
+[4.030s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__rosidl_typesupport_introspection_c.h
+[4.031s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.031s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_introspection_c.so
+[4.031s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_introspection_c.so" to ""
+[4.032s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_c.so
+[4.032s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_c.so" to ""
+[4.032s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg
+[4.032s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg
+[4.032s] -- Up-to-date: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail
+[4.032s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__type_support.cpp
+[4.033s] -- Installing: /home/honey/pico_ws/install/controller_msg/include/controller_msg/controller_msg/msg/detail/pid_tune__rosidl_typesupport_introspection_cpp.hpp
+[4.033s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_introspection_cpp.so
+[4.033s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_introspection_cpp.so" to ""
+[4.033s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_cpp.so
+[4.034s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_typesupport_cpp.so" to ""
+[4.034s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/pythonpath.sh
+[4.034s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/pythonpath.dsv
+[4.034s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg-0.0.0-py3.10.egg-info
+[4.034s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg-0.0.0-py3.10.egg-info/top_level.txt
+[4.035s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.035s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg-0.0.0-py3.10.egg-info/PKG-INFO
+[4.035s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.035s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg
+[4.035s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.036s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.036s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/__init__.py
+[4.036s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/_controller_msg_s.ep.rosidl_typesupport_introspection_c.c
+[4.036s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/msg
+[4.036s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/msg/__init__.py
+[4.036s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/msg/_pid_tune.py
+[4.037s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/msg/_pid_tune_s.c
+[4.037s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/_controller_msg_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.037s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/libcontroller_msg__rosidl_generator_py.so
+[4.037s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/_controller_msg_s.ep.rosidl_typesupport_c.c
+[4.037s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.078s] Listing '/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg'...
+[4.078s] Compiling '/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/__init__.py'...
+[4.079s] Listing '/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/msg'...
+[4.079s] Compiling '/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/msg/__init__.py'...
+[4.079s] Compiling '/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/msg/_pid_tune.py'...
+[4.086s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.087s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.087s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.088s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.088s] -- Installing: /home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.088s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages/controller_msg/controller_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.088s] -- Installing: /home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_generator_py.so
+[4.089s] -- Set runtime path of "/home/honey/pico_ws/install/controller_msg/lib/libcontroller_msg__rosidl_generator_py.so" to ""
+[4.089s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/msg/PIDTune.idl
+[4.089s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/msg/PIDTune.msg
+[4.090s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/ament_index/resource_index/package_run_dependencies/controller_msg
+[4.090s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/ament_index/resource_index/parent_prefix_path/controller_msg
+[4.090s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/ament_prefix_path.sh
+[4.090s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/ament_prefix_path.dsv
+[4.091s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/path.sh
+[4.091s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/environment/path.dsv
+[4.091s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/local_setup.bash
+[4.091s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/local_setup.sh
+[4.091s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/local_setup.zsh
+[4.092s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/local_setup.dsv
+[4.092s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/package.dsv
+[4.092s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/ament_index/resource_index/packages/controller_msg
+[4.093s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_generator_cExport.cmake
+[4.093s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_generator_cExport-noconfig.cmake
+[4.093s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_typesupport_fastrtps_cExport.cmake
+[4.093s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.093s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_generator_cppExport.cmake
+[4.094s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.094s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.094s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_introspection_cExport.cmake
+[4.094s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.095s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_cExport.cmake
+[4.095s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_cExport-noconfig.cmake
+[4.095s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_introspection_cppExport.cmake
+[4.095s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.096s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_cppExport.cmake
+[4.096s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msg__rosidl_typesupport_cppExport-noconfig.cmake
+[4.096s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_generator_pyExport.cmake
+[4.096s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/export_controller_msg__rosidl_generator_pyExport-noconfig.cmake
+[4.096s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/rosidl_cmake-extras.cmake
+[4.097s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.097s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.097s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/ament_cmake_export_libraries-extras.cmake
+[4.097s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/ament_cmake_export_targets-extras.cmake
+[4.098s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.098s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.098s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msgConfig.cmake
+[4.098s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/cmake/controller_msgConfig-version.cmake
+[4.098s] -- Installing: /home/honey/pico_ws/install/controller_msg/share/controller_msg/package.xml
+[4.103s] Invoked command in '/home/honey/pico_ws/build/controller_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/controller_msg

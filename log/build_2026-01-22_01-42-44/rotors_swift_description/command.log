@@ -1,0 +1,4 @@
+Invoking command in '/home/honey/pico_ws/build/rotors_swift_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/rotors_swift_description -- -j16 -l16
+Invoked command in '/home/honey/pico_ws/build/rotors_swift_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/honey/pico_ws/build/rotors_swift_description -- -j16 -l16
+Invoking command in '/home/honey/pico_ws/build/rotors_swift_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/rotors_swift_description
+Invoked command in '/home/honey/pico_ws/build/rotors_swift_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/honey/pico_ws/build/rotors_swift_description

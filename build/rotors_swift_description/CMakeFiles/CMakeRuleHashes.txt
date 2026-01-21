@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+9a52ec6c47e49894b1929fdfe590e47c CMakeFiles/rotors_swift_description_uninstall

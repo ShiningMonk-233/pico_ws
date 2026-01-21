@@ -1,0 +1,83 @@
+[0.010s] Invoking command in '/home/honey/pico_ws/build/rotors_control': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/honey/pico_ws/install/mav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/honey/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/rotors_control -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/rotors_control
+[0.058s] -- The C compiler identification is GNU 11.4.0
+[0.107s] -- The CXX compiler identification is GNU 11.4.0
+[0.113s] -- Detecting C compiler ABI info
+[0.175s] -- Detecting C compiler ABI info - done
+[0.183s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.184s] -- Detecting C compile features
+[0.184s] -- Detecting C compile features - done
+[0.188s] -- Detecting CXX compiler ABI info
+[0.256s] -- Detecting CXX compiler ABI info - done
+[0.261s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.261s] -- Detecting CXX compile features
+[0.262s] -- Detecting CXX compile features - done
+[0.263s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.391s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.471s] -- Found mav_msgs: 3.3.3 (/home/honey/pico_ws/install/mav_msgs/share/mav_msgs/cmake)
+[0.497s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.501s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.506s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.515s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.526s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.593s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.620s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.622s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.709s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.735s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.775s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.782s] -- Looking for pthread.h
+[0.849s] -- Looking for pthread.h - found
+[0.849s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.921s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.922s] -- Found Threads: TRUE  
+[0.952s] -- Found actuator_msgs: 0.0.1 (/opt/ros/humble/share/actuator_msgs/cmake)
+[0.967s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.033s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.034s] -- Configured cppcheck include dirs: /home/honey/pico_ws/src/rotors_simulator/rotors_control/include
+[1.034s] -- Configured cppcheck exclude dirs and/or files: 
+[1.035s] -- Added test 'lint_cmake' to check CMake code style
+[1.036s] -- Added test 'uncrustify' to check C / C++ code style
+[1.036s] -- Configured uncrustify additional arguments: 
+[1.036s] -- Added test 'xmllint' to check XML markup files
+[1.039s] -- Configuring done
+[1.050s] -- Generating done
+[1.055s] -- Build files have been written to: /home/honey/pico_ws/build/rotors_control
+[1.066s] Invoked command in '/home/honey/pico_ws/build/rotors_control' returned '0': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/honey/pico_ws/install/mav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/honey/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/honey/pico_ws/src/rotors_simulator/rotors_control -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/rotors_control
+[1.068s] Invoking command in '/home/honey/pico_ws/build/rotors_control': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/honey/pico_ws/install/mav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/honey/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/honey/pico_ws/build/rotors_control -- -j16 -l16
+[1.116s] [ 25%] [32mBuilding CXX object CMakeFiles/roll_pitch_yawrate_thrust_controller.dir/src/library/roll_pitch_yawrate_thrust_controller.cpp.o[0m
+[10.979s] [ 50%] [32m[1mLinking CXX static library libroll_pitch_yawrate_thrust_controller.a[0m
+[11.052s] [ 50%] Built target roll_pitch_yawrate_thrust_controller
+[11.072s] [ 75%] [32mBuilding CXX object CMakeFiles/roll_pitch_yawrate_thrust_controller_node.dir/src/nodes/roll_pitch_yawrate_thrust_controller_node.cpp.o[0m
+[21.545s] [100%] [32m[1mLinking CXX executable roll_pitch_yawrate_thrust_controller_node[0m
+[22.037s] [100%] Built target roll_pitch_yawrate_thrust_controller_node
+[22.049s] Invoked command in '/home/honey/pico_ws/build/rotors_control' returned '0': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/honey/pico_ws/install/mav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/honey/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/honey/pico_ws/build/rotors_control -- -j16 -l16
+[22.050s] Invoking command in '/home/honey/pico_ws/build/rotors_control': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/honey/pico_ws/install/mav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/honey/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/honey/pico_ws/build/rotors_control
+[22.056s] -- Install configuration: ""
+[22.057s] -- Installing: /home/honey/pico_ws/install/rotors_control/lib/libroll_pitch_yawrate_thrust_controller.a
+[22.061s] -- Installing: /home/honey/pico_ws/install/rotors_control/lib/rotors_control/roll_pitch_yawrate_thrust_controller_node
+[22.067s] -- Set runtime path of "/home/honey/pico_ws/install/rotors_control/lib/rotors_control/roll_pitch_yawrate_thrust_controller_node" to ""
+[22.067s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/environment/library_path.sh
+[22.067s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/environment/library_path.dsv
+[22.067s] -- Installing: /home/honey/pico_ws/install/rotors_control/include/rotors_control
+[22.067s] -- Installing: /home/honey/pico_ws/install/rotors_control/include/rotors_control/common.hpp
+[22.067s] -- Installing: /home/honey/pico_ws/install/rotors_control/include/rotors_control/parameters_ros.hpp
+[22.067s] -- Installing: /home/honey/pico_ws/install/rotors_control/include/rotors_control/parameters.hpp
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/include/rotors_control/roll_pitch_yawrate_thrust_controller.hpp
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/ament_index/resource_index/package_run_dependencies/rotors_control
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/ament_index/resource_index/parent_prefix_path/rotors_control
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/environment/ament_prefix_path.sh
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/environment/ament_prefix_path.dsv
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/environment/path.sh
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/environment/path.dsv
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/local_setup.bash
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/local_setup.sh
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/local_setup.zsh
+[22.068s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/local_setup.dsv
+[22.069s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/package.dsv
+[22.069s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/ament_index/resource_index/packages/rotors_control
+[22.069s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.069s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/cmake/ament_cmake_export_libraries-extras.cmake
+[22.069s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/cmake/rotors_controlConfig.cmake
+[22.069s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/cmake/rotors_controlConfig-version.cmake
+[22.069s] -- Installing: /home/honey/pico_ws/install/rotors_control/share/rotors_control/package.xml
+[22.071s] Invoked command in '/home/honey/pico_ws/build/rotors_control' returned '0': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/honey/pico_ws/install/mav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/honey/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/honey/pico_ws/build/rotors_control

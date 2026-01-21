@@ -1,0 +1,2 @@
+Invoking command in '/home/honey/pico_ws/build/mav_system_msgs': /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_system_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_system_msgs
+Invoked command in '/home/honey/pico_ws/build/mav_system_msgs' returned '1': /usr/bin/cmake /home/honey/pico_ws/src/mav_comm/mav_system_msgs -DCMAKE_INSTALL_PREFIX=/home/honey/pico_ws/install/mav_system_msgs
