@@ -1,0 +1,11 @@
+[0.058s] Invoking command in '/home/honey/pico_ws/build/rotors_control': AMENT_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/honey/pico_ws/install/mav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/honey/pico_ws/install/mav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/honey/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/honey/pico_ws/build/rotors_control -- -j16 -l16
+[0.113s] [35m[1mConsolidate compiler generated dependencies of target roll_pitch_yawrate_thrust_controller[0m
+[0.135s] [ 50%] Built target roll_pitch_yawrate_thrust_controller
+[0.158s] [35m[1mConsolidate compiler generated dependencies of target roll_pitch_yawrate_thrust_controller_node[0m
+[0.188s] [ 75%] [32m[1mLinking CXX executable roll_pitch_yawrate_thrust_controller_node[0m
+[0.792s] /usr/bin/ld: CMakeFiles/roll_pitch_yawrate_thrust_controller_node.dir/src/nodes/roll_pitch_yawrate_thrust_controller_node.cpp.o: in function `std::enable_if<rosidl_generator_traits::is_message<mav_msgs::msg::RollPitchYawrateThrust_<std::allocator<void> > >::value, rosidl_message_type_support_t const&>::type rclcpp::get_message_type_support_handle<mav_msgs::msg::RollPitchYawrateThrust_<std::allocator<void> > >()':
+[0.792s] roll_pitch_yawrate_thrust_controller_node.cpp:(.text._ZN6rclcpp31get_message_type_support_handleIN8mav_msgs3msg23RollPitchYawrateThrust_ISaIvEEEEENSt9enable_ifIXsrN23rosidl_generator_traits10is_messageIT_EE5valueERK29rosidl_message_type_support_tE4typeEv[_ZN6rclcpp31get_message_type_support_handleIN8mav_msgs3msg23RollPitchYawrateThrust_ISaIvEEEEENSt9enable_ifIXsrN23rosidl_generator_traits10is_messageIT_EE5valueERK29rosidl_message_type_support_tE4typeEv]+0x10): undefined reference to `rosidl_message_type_support_t const* rosidl_typesupport_cpp::get_message_type_support_handle<mav_msgs::msg::RollPitchYawrateThrust_<std::allocator<void> > >()'
+[0.863s] collect2: error: ld returned 1 exit status
+[0.865s] gmake[2]: *** [CMakeFiles/roll_pitch_yawrate_thrust_controller_node.dir/build.make:200: roll_pitch_yawrate_thrust_controller_node] Error 1
+[0.865s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/roll_pitch_yawrate_thrust_controller_node.dir/all] Error 2
+[0.865s] gmake: *** [Makefile:146: all] Error 2
